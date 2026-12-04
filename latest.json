@@ -1,8 +1,8 @@
 {
     "Schema":  1,
     "App":  "AA",
-    "Version":  "0.6.10",
-    "DownloadUrl":  "https://github.com/curtner04/anvil-aide-downloads/releases/download/anvil-aide-0.6.10-d33fbc1e4b11c620/AA-Setup.exe",
-    "SHA256":  "d33fbc1e4b11c62021f5f0a81824006f890f5eb1f71ab323fe4b196306436cde",
-    "Bytes":  2949891
+    "Version":  "0.6.14",
+    "DownloadUrl":  "https://github.com/curtner04/anvil-aide-downloads/releases/download/anvil-aide-0.6.14-2adeadf4e8b8bcd6/AA-Setup.exe",
+    "SHA256":  "2adeadf4e8b8bcd67a3dc5ee5f2f4855c7f59cb9ea41094f34360073dd065c59",
+    "Bytes":  2961192
 }
